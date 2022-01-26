@@ -41,4 +41,10 @@ The saved data can be removed in following ways :
 > kicking the bot will remove the prefix and welcome setup which used used the id
 * For saved user IDs
 > they get removed within a week time itself.
+
+### FAQS
+* Who can use this bot ?
+> The bot is completely sfw and anyone who is allowed to have a discord account (13+) can use it.
+* Can I talk to the developer ?
+> DMs and friend requests are open :) [Sarthak_#0460](https://discord.com/users/580034015759826944)
  
