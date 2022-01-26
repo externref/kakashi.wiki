@@ -11,7 +11,7 @@ Here's a list of data we use for the functioning of the bot
     >The cache is required for various information commands within the bot !
 
 
-### DATA WE STORE
+### ✨ DATA WE STORE
 We store minimal amount of data from you , which includes 
 * IDs of the server who use custom prefixes and custom embed colors 
 * ID of channels where the welcome message needs to send messages upon a user joining
@@ -20,7 +20,7 @@ We store minimal amount of data from you , which includes
 
 
 
-### WHO CAN ACCESS THIS DATA?
+### ✨ WHO CAN ACCESS THIS DATA?
 **Cache** : The cache data is saved within the bot's script and no-where locally , it completely non-
 accessible  to anyone other than the bot
 
@@ -28,13 +28,13 @@ accessible  to anyone other than the bot
 
 
 
-### HOW CAN WE MAKE SURE THAT THE DATA IS SECURED ?
+### ✨ HOW CAN WE MAKE SURE THAT THE DATA IS SECURED ?
 Application is hosted on a dedicated VPS with complete security . 
 The bot is fully open sourced , just to keep a transparency between the developer and the users !
 
 
 
-### I WANT ALL OF MY INFORMATION TO BE DELETED .
+### ✨ I WANT ALL OF MY INFORMATION TO BE DELETED .
 The bot does not statically save any of the data which can be used against you, in case you still want to get it removed
 The saved data can be removed in following ways : 
 * For guild IDS 
